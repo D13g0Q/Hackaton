@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de Productos - SportShop</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">SportShop</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="producto.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+        <button class="btn btn-success ms-3">Carrito</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-primary text-white text-center p-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Catálogo de Productos</h1>
+      <p class="lead">Explora nuestra colección completa de artículos deportivos</p>
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row">
+        <!-- Filtros -->
+        <aside class="col-md-3 mb-4">
+          <h4>Filtros</h4>
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Categoría</label>
+              <select class="form-select">
+                <option>Todos</option>
+                <option>Calzado</option>
+                <option>Ropa</option>
+                <option>Accesorios</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Precio máximo</label>
+              <input type="number" class="form-control" placeholder="Ej. 1000">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Aplicar filtros</button>
+          </form>
+        </aside>
+
+        <!-- Productos -->
+        <div class="col-md-9">
+          <div class="row">
+            <!-- Producto -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100">
+                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Tenis deportivos">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Tenis Running</h5>
+                  <p class="card-text">$1,299 MXN</p>
+                  <button class="btn btn-success">Agregar al carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- Producto -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100">
+                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Balón de fútbol">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Balón Fútbol</h5>
+                  <p class="card-text">$499 MXN</p>
+                  <button class="btn btn-success">Agregar al carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- Producto -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100">
+                <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Playera deportiva">
+                <div class="card-body text-center">
+                  <h5 class="card-title">Playera Dry-Fit</h5>
+                  <p class="card-text">$399 MXN</p>
+                  <button class="btn btn-success">Agregar al carrito</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Paginación -->
+          <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center">
+              <li class="page-item disabled"><a class="page-link">Anterior</a></li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item"><a class="page-link" href="#">Siguiente</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3">
+    <p>SportShop © 2026 | Contacto: info@sportshop.com | Tel: 55-1234-5678</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
